@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | TechFest 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"> TechFest 2027</a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="events.html">Events</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="register.html">Register</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<div class="hero"><div class="hero-inner">
+  <span class="chip-date">18 - 20 March 2027 | Patna</span>
+  <h1>Tech<span>Fest</span><br>2027</h1>
+  <p class="tag">Three days of code, circuits and robots. Compete, build and meet people who love making things.</p>
+  <a class="btn" href="register.html">Register now</a><a class="btn ghost" href="events.html">Explore events</a>
+  <div class="count" aria-live="off"><div><b id="d">00</b><small>days</small></div><div><b id="h">00</b><small>hours</small></div><div><b id="m">00</b><small>minutes</small></div><div><b id="s">00</b><small>seconds</small></div></div>
+</div></div>
+<main>
+<div class="stats">
+  <div><b>3</b><span>days</span></div><div><b>5</b><span>events</span></div><div><b>24h</b><span>hackathon</span></div><div><b>₹1 lakh</b><span>prize pool</span></div>
+</div>
+
+<section style="margin-top:4rem" aria-labelledby="about">
+  <div class="split">
+    <div>
+      <h2 id="about">About the fest</h2>
+      <p class="lead">TechFest is the annual technical festival of Gangetic Institute of Technology. In 2027 we bring five competitions, a 24-hour hackathon and a concert night to one campus.</p>
+      <p>Whether you write code, solder boards or just enjoy a good quiz, there is an event for you. First-year students are welcome, and no event needs prior experience.</p>
+    </div>
+    <img src="images/logo.svg" alt="TechFest circuit logo">
+  </div>
+</section>
+
+<section aria-labelledby="when-where">
+  <h2 id="when-where">Dates and venue</h2>
+  <div class="cards">
+    <div class="card"><span class="ico" aria-hidden="true">📅</span><h3>Dates</h3><p>18, 19 and 20 March 2027</p></div>
+    <div class="card" style="--c:var(--gold)"><span class="ico" aria-hidden="true">📍</span><h3>Venue</h3><p>Gangetic Institute of Technology, Kankarbagh, Patna, Bihar</p></div>
+    <div class="card" style="--c:var(--coral)"><span class="ico" aria-hidden="true">🎟️</span><h3>Entry</h3><p>Free for all college students with a valid ID card</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="top-events">
+  <h2 id="top-events">Featured events</h2>
+  <div class="cards"><article class="card" style="--c:#4be3b5"><span class="ico" aria-hidden="true">💻</span><h3>Code Sprint</h3><span class="badge">₹100</span><span class="badge light">19 Mar 2027</span><p>A timed competitive programming contest with ten problems from easy to...</p><a class="more" href="events.html">Event details</a></article><article class="card" style="--c:#f5b82e"><span class="ico" aria-hidden="true">🚀</span><h3>HackTech 24</h3><span class="badge">₹400 per team</span><span class="badge light">18 Mar 2027</span><p>Teams of up to four build a working prototype in 24 hours around a soc...</p><a class="more" href="events.html">Event details</a></article><article class="card" style="--c:#ff6b57"><span class="ico" aria-hidden="true">🤖</span><h3>Robo Race</h3><span class="badge">₹300 per team</span><span class="badge light">20 Mar 2027</span><p>Build a line-following robot and race it on a timed track. Heats on Da...</p><a class="more" href="events.html">Event details</a></article></div>
+</section>
+
+<section class="band" aria-labelledby="watch">
+  <h2 id="watch">Teaser and theme music</h2>
+  <div class="media">
+    <!-- Replace the video ID after /embed/ with your own TechFest teaser -->
+    <iframe src="https://www.youtube.com/embed/jNQXAC9IVRw" title="TechFest 2027 teaser video" allowfullscreen loading="lazy"></iframe>
+    <div>
+      <p>Press play to hear the TechFest theme.</p>
+      <audio controls src="media/theme.wav">Your browser does not support the audio element.</audio>
+      <a class="btn" href="docs/brochure.pdf" download>Download event brochure</a>
+    </div>
+  </div>
+</section>
+<script>
+const start=new Date("2027-03-18T09:00:00+05:30");
+function tick(){let t=Math.max(0,start-new Date())/1000;
+const v={d:Math.floor(t/86400),h:Math.floor(t%86400/3600),m:Math.floor(t%3600/60),s:Math.floor(t%60)};
+for(const k in v)document.getElementById(k).textContent=String(v[k]).padStart(2,"0");}
+tick();setInterval(tick,1000);
+</script>
+</main>
+<footer class="site-footer">
+  <div class="foot">
+    <section><h3>TechFest 2027</h3><p>The annual technical festival of Gangetic Institute of Technology, Patna. 18 to 20 March 2027.</p></section>
+    <nav aria-label="Footer navigation"><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="register.html">Register</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <section><h3>Get in touch</h3><p><a href="mailto:techfest@gitpatna.example">techfest@gitpatna.example</a></p><p><a href="docs/brochure.pdf" download>Download brochure</a></p></section>
+  </div>
+  <p class="copy">&copy; 2027 TechFest. A fictional fest created for a college assignment.</p>
+</footer>
+</body>
+</html>

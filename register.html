@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | TechFest 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="TechFest logo"> TechFest 2027</a>
+    <nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="register.html" aria-current="page">Register</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<div class="page-hero"><div class="wrap"><h1>Register for TechFest</h1><p>Fill in the form below. It takes under two minutes.</p></div></div>
+<main>
+<section aria-labelledby="rg-form">
+  <h2 id="rg-form">Registration form</h2>
+  <form action="#" method="post">
+    <div class="grid2">
+      <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" required></div>
+      <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+      <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required></div>
+      <div class="field"><label for="dept">Department</label>
+        <select id="dept" name="department" required><option value="">Select your department</option><option>Computer Science</option><option>Information Technology</option><option>Electronics</option><option>Mechanical</option><option>Civil</option><option>Electrical</option></select></div>
+    </div>
+    <fieldset><legend>Year of study</legend><label class="pill"><input type="radio" name="year" value="1" required> Year 1</label><label class="pill"><input type="radio" name="year" value="2"> Year 2</label><label class="pill"><input type="radio" name="year" value="3"> Year 3</label><label class="pill"><input type="radio" name="year" value="4"> Year 4</label></fieldset>
+    <fieldset><legend>Event preferences</legend><label class="pill"><input type="checkbox" name="events" value="code-sprint"> Code Sprint</label><label class="pill"><input type="checkbox" name="events" value="hacktech-24"> HackTech 24</label><label class="pill"><input type="checkbox" name="events" value="robo-race"> Robo Race</label><label class="pill"><input type="checkbox" name="events" value="tech-quiz"> Tech Quiz</label><label class="pill"><input type="checkbox" name="events" value="pixel-poster"> Pixel Poster</label></fieldset>
+    <div class="field"><label for="msg">Anything we should know?</label><textarea id="msg" name="message" rows="4" placeholder="Team members, special requirements, questions"></textarea></div>
+    <button class="btn" type="submit">Submit registration</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="foot">
+    <section><h3>TechFest 2027</h3><p>The annual technical festival of Gangetic Institute of Technology, Patna. 18 to 20 March 2027.</p></section>
+    <nav aria-label="Footer navigation"><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="events.html">Events</a></li><li><a href="schedule.html">Schedule</a></li><li><a href="register.html">Register</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <section><h3>Get in touch</h3><p><a href="mailto:techfest@gitpatna.example">techfest@gitpatna.example</a></p><p><a href="docs/brochure.pdf" download>Download brochure</a></p></section>
+  </div>
+  <p class="copy">&copy; 2027 TechFest. A fictional fest created for a college assignment.</p>
+</footer>
+</body>
+</html>
